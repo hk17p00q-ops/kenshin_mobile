@@ -1,0 +1,395 @@
+[
+  {
+    "no": "1",
+    "text": "3歳児健康診査で異常等を指摘されましたか",
+    "type": "check",
+    "left": "いいえ",
+    "right": "はい",
+    "default": "left"
+  },
+  {
+    "no": "2",
+    "text": "（前の質問で「はい」と回答した方）医療機関で精査や治療等を受けましたか",
+    "type": "check",
+    "left": "はい",
+    "right": "いいえ",
+    "default": "left"
+  },
+  {
+    "no": "3",
+    "text": "片足で5秒以上、立つことができますか",
+    "type": "check",
+    "left": "はい",
+    "right": "いいえ",
+    "default": "left"
+  },
+  {
+    "no": "4",
+    "text": "ボタンのかけはずしができますか",
+    "type": "check",
+    "left": "はい",
+    "right": "いいえ",
+    "default": "left"
+  },
+  {
+    "no": "5",
+    "text": "お手本を見て四角が書けますか",
+    "type": "check",
+    "left": "はい",
+    "right": "いいえ",
+    "default": "left"
+  },
+  {
+    "no": "6",
+    "text": "はっきりした発音で話ができますか（カ行・サ行がタ行に置き換わったり不明瞭な発音がない）",
+    "type": "check",
+    "left": "はい",
+    "right": "いいえ",
+    "default": "left"
+  },
+  {
+    "no": "7",
+    "text": "目のことで気になる症状はありますか",
+    "type": "check",
+    "left": "いいえ",
+    "right": "はい",
+    "default": "left"
+  },
+  {
+    "no": "8",
+    "text": "聞き間違いが多いですか",
+    "type": "check",
+    "left": "いいえ",
+    "right": "はい",
+    "default": "left"
+  },
+  {
+    "no": "9",
+    "text": "しりとりができますか",
+    "type": "check",
+    "left": "はい",
+    "right": "いいえ",
+    "default": "left"
+  },
+  {
+    "no": "10",
+    "text": "じゃんけんの勝ち負けがわかりますか",
+    "type": "check",
+    "left": "はい",
+    "right": "いいえ",
+    "default": "left"
+  },
+  {
+    "no": "11",
+    "text": "言葉で自分の要求や気持ちを表し、会話をすることがうまくできますか",
+    "type": "check",
+    "left": "はい",
+    "right": "いいえ",
+    "default": "left"
+  },
+  {
+    "no": "12",
+    "text": "カッとなったり、かんしゃくをおこしたりすることがよくありますか",
+    "type": "check",
+    "left": "いいえ",
+    "right": "はい",
+    "default": "left",
+    "important": true
+  },
+  {
+    "no": "13",
+    "text": "注意しても全く聞かないですか",
+    "type": "check",
+    "left": "いいえ",
+    "right": "はい",
+    "default": "left",
+    "important": true
+  },
+  {
+    "no": "14",
+    "text": "長い時間でも落ち着いてじっとしていることができますか",
+    "type": "check",
+    "left": "はい",
+    "right": "いいえ",
+    "default": "left"
+  },
+  {
+    "no": "15",
+    "text": "すぐに気が散りやすく、注意を集中できないですか",
+    "type": "check",
+    "left": "いいえ",
+    "right": "はい",
+    "default": "left",
+    "important": true
+  },
+  {
+    "no": "16",
+    "text": "順番を待つことができますか",
+    "type": "check",
+    "left": "はい",
+    "right": "いいえ",
+    "default": "left"
+  },
+  {
+    "no": "17",
+    "text": "ルールに従って遊ぶことが苦手ですか",
+    "type": "check",
+    "left": "いいえ",
+    "right": "はい",
+    "default": "left",
+    "important": true
+  },
+  {
+    "no": "18",
+    "text": "生活や遊びの中で特定の物や動作にこだわりが強いと感じますか",
+    "type": "check",
+    "left": "いいえ",
+    "right": "はい",
+    "default": "left",
+    "important": true
+  },
+  {
+    "no": "19",
+    "text": "集団生活では、友達と一緒に遊んだり、行動することができますか",
+    "type": "check",
+    "left": "はい",
+    "right": "いいえ",
+    "default": "left",
+    "important": true
+  },
+  {
+    "no": "20",
+    "text": "自分から進んで他人を手伝いますか（親・先生・子どもたちなど）",
+    "type": "check",
+    "left": "はい",
+    "right": "いいえ",
+    "default": "left"
+  },
+  {
+    "no": "21",
+    "text": "頭がいたい、お腹がいたい、気持ちが悪いなどと、よく訴えますか",
+    "type": "check",
+    "left": "いいえ",
+    "right": "はい",
+    "default": "left",
+    "important": true
+  },
+  {
+    "no": "22",
+    "text": "一人でいるのが好きで、一人で遊ぶことが多いですか",
+    "type": "check",
+    "left": "いいえ",
+    "right": "はい",
+    "default": "left",
+    "important": true
+  },
+  {
+    "no": "23",
+    "text": "友達と協力しあう遊びができますか（砂で一つの山を作るなど）",
+    "type": "check",
+    "left": "はい",
+    "right": "いいえ",
+    "default": "left",
+    "important": true
+  },
+  {
+    "no": "24",
+    "text": "外で体を動かす遊びをしますか",
+    "type": "check",
+    "left": "はい",
+    "right": "いいえ",
+    "default": "left"
+  },
+  {
+    "no": "25",
+    "text": "朝食を毎日食べますか",
+    "type": "check",
+    "left": "はい",
+    "right": "いいえ",
+    "default": "left"
+  },
+  {
+    "no": "26",
+    "text": "ふだん大人を含む家族で一緒に食事を食べますか",
+    "type": "check",
+    "left": "はい",
+    "right": "いいえ",
+    "default": "left"
+  },
+  {
+    "no": "27",
+    "text": "保護者が毎日、仕上げ磨きをしていますか",
+    "type": "select",
+    "options": [
+      "",
+      "仕上げ磨きをしている",
+      "保護者のみで磨いている",
+      "こどもだけで磨いている",
+      "こどもも保護者も磨いていない"
+    ]
+  },
+  {
+    "no": "28",
+    "text": "うんちをひとりでしますか",
+    "type": "check",
+    "left": "はい",
+    "right": "いいえ",
+    "default": "left"
+  },
+  {
+    "no": "29",
+    "text": "5歳になる前までに受ける予防接種は終了していますか",
+    "type": "check",
+    "left": "はい",
+    "right": "いいえ",
+    "default": "left"
+  },
+  {
+    "no": "30",
+    "text": "テレビやスマートフォンなどを長時間見せないようにしていますか",
+    "type": "check",
+    "left": "はい",
+    "right": "いいえ",
+    "default": "left"
+  },
+  {
+    "no": "31",
+    "text": "寝る直前にテレビや動画を観ますか",
+    "type": "check",
+    "left": "いいえ",
+    "right": "はい",
+    "default": "left"
+  },
+  {
+    "no": "32",
+    "text": "お子さんの睡眠で困っていることがありますか",
+    "type": "check",
+    "left": "いいえ",
+    "right": "はい",
+    "default": "left",
+    "important": true
+  },
+  {
+    "no": "33",
+    "text": "現在、お子さんのお母さんは喫煙をしていますか",
+    "type": "check",
+    "left": "なし",
+    "right": "あり",
+    "default": "left"
+  },
+  {
+    "no": "34",
+    "text": "現在、お子さんのお父さん（パートナー）は喫煙をしていますか",
+    "type": "check",
+    "left": "なし",
+    "right": "あり",
+    "default": "left"
+  },
+  {
+    "no": "35",
+    "text": "あなたご自身の睡眠で困っていることはありますか",
+    "type": "check",
+    "left": "いいえ",
+    "right": "はい",
+    "default": "left"
+  },
+  {
+    "no": "36",
+    "text": "あなたはゆったりとした気分でお子さんと過ごせる時間がありますか",
+    "type": "select",
+    "options": [
+      "",
+      "はい",
+      "いいえ",
+      "何ともいえない"
+    ]
+  },
+  {
+    "no": "37",
+    "text": "あなたはお子さんに対して育てにくさを感じていますか",
+    "type": "select",
+    "options": [
+      "",
+      "感じない",
+      "時々感じる",
+      "いつも感じる"
+    ]
+  },
+  {
+    "no": "38",
+    "text": "（育てにくさを感じると答えた方へ）困ったときの相談先や解決方法を知っていますか",
+    "type": "check",
+    "left": "はい",
+    "right": "いいえ",
+    "default": "left"
+  },
+  {
+    "no": "39",
+    "text": "子育てにおいて「もう無理」「誰か助けて」と感じたことがありますか",
+    "type": "select",
+    "options": [
+      "",
+      "まったくない",
+      "ほとんどない",
+      "時々ある",
+      "いつもある"
+    ]
+  },
+  {
+    "no": "40",
+    "text": "子育てについて気軽に相談できる人やサポートしてくれる人はいますか",
+    "type": "check",
+    "left": "はい",
+    "right": "いいえ",
+    "default": "left"
+  },
+  {
+    "no": "41",
+    "text": "この地域で今後も子育てをしていきたいと思いますか",
+    "type": "select",
+    "options": [
+      "",
+      "そう思う",
+      "どちらかといえばそう思う",
+      "どちらかといえばそう思わない",
+      "そう思わない"
+    ]
+  },
+  {
+    "no": "42",
+    "text": "現在の暮らしの経済的状況を総合的にみてどう感じていますか",
+    "type": "select",
+    "options": [
+      "",
+      "大変ゆとりがある",
+      "ややゆとりがある",
+      "普通",
+      "やや苦しい",
+      "大変苦しい"
+    ]
+  },
+  {
+    "no": "43",
+    "text": "お子さんが大人同士のけんかや暴力を目撃することはありますか",
+    "type": "check",
+    "left": "いいえ",
+    "right": "はい",
+    "default": "left"
+  },
+  {
+    "no": "44",
+    "text": "この数か月の間に家庭で以下のことがありましたか（複数選択可）",
+    "type": "multi",
+    "options": [
+      "しつけのし過ぎがあった",
+      "感情的に叩いた",
+      "乳幼児だけを家に残して外出した",
+      "長時間食事を与えなかった",
+      "感情的な言葉で怒鳴った",
+      "いずれも該当しない"
+    ],
+    "default": [
+      "いずれも該当しない"
+    ]
+  }
+]
